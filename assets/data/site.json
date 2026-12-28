@@ -557,21 +557,7 @@
       "notes": "Advertisement for Liftonic"
     }
   ],
-  "upcoming": [
-    {
-      "id": "show-mscsgryv-hfrk",
-      "title": "AES Indiana Yuletide Celebration",
-      "role": "Featured Dancer",
-      "venue": "Hilbert circle theatre - Indianapolis, IN",
-      "month": "December 4-23",
-      "year": "2026",
-      "onsale": "tickets on sale now!",
-      "tickets": "https://www.indianapolissymphony.org/event/2026yuletide/",
-      "poster": "assets/img/shows/aes-indiana-yuletide-celebration_show-mscsgryv-hfrk.jpg",
-      "posterAlt": "",
-      "featured": false
-    }
-  ],
+  "upcoming": [],
   "upcomingNote": "More announcements coming soon. Follow along on Instagram for the latest.",
   "contact": {
     "headline": "Let's create something together!",
