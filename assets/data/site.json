@@ -7,10 +7,10 @@
     "introImage": "assets/img/intro_2026-08-15.jpg",
     "introImageAlt": "Hannah Jew seated in a studio, one foot en pointe, notes in hand",
     "nextShow": {
-      "kicker": "currently",
-      "title": "Dancing in",
-      "role": "AES Indiana Yuletide Celebration w/Indianapolis Symphony Orchestra",
-      "venue": "Indianapolis, IN",
+      "kicker": "upcoming",
+      "title": "",
+      "role": "Stay Tuned for 2027 announcements...",
+      "venue": "<br>",
       "link": "upcoming.html",
       "linkLabel": "All upcoming"
     },
@@ -557,7 +557,21 @@
       "notes": "Advertisement for Liftonic"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "id": "show-mscsgryv-hfrk",
+      "title": "AES Indiana Yuletide Celebration",
+      "role": "Featured Dancer",
+      "venue": "Hilbert circle theatre - Indianapolis, IN",
+      "month": "December 4-23",
+      "year": "2026",
+      "onsale": "tickets on sale now!",
+      "tickets": "https://www.indianapolissymphony.org/event/2026yuletide/",
+      "poster": "assets/img/shows/aes-indiana-yuletide-celebration_show-mscsgryv-hfrk.jpg",
+      "posterAlt": "",
+      "featured": false
+    }
+  ],
   "upcomingNote": "More announcements coming soon. Follow along on Instagram for the latest.",
   "contact": {
     "headline": "Let's create something together!",
